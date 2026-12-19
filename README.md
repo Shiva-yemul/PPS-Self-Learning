@@ -4,8 +4,8 @@ Welcome to my repository for the Programming Through Problem Solving (PPS) cours
 
 🧑‍🎓 Student Details
 
-- Student Name: Tanmay Santosh Shelke
-- Roll Number / PRN: [Enter your Roll Number or PRN]
+- Student Name: Shivprasad Ramkrishna Yemul
+- Roll Number : 16
 - Course Name: Programming Through Problem Solving (PPS)
 - Branch / Department: Data Science (DS)
 - Academic Year: 2026-2027
